@@ -2614,3 +2614,10 @@ body.page-inner .equipment-btn-book:hover {
   body.page-inner .equipment-card-img { width: 100%; margin: 0; border-radius: 0; }
   body.page-inner .equipment-button-row { flex-direction: row; }
 }
+
+/* Services page: justified paragraphs */
+body.page-services .doc-body p {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
